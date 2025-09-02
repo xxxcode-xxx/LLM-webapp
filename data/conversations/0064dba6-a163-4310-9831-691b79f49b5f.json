@@ -1,0 +1,11 @@
+{
+  "id": "0064dba6-a163-4310-9831-691b79f49b5f",
+  "title": "Untitled chat",
+  "updated": "2025-08-27T01:58:33",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant."
+    }
+  ]
+}

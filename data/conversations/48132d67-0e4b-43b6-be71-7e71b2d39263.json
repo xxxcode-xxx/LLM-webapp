@@ -1,0 +1,19 @@
+{
+  "id": "48132d67-0e4b-43b6-be71-7e71b2d39263",
+  "title": "보리가 누구야?",
+  "updated": "2025-08-27T20:56:06",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant."
+    },
+    {
+      "role": "user",
+      "content": "보리가 누구야?"
+    },
+    {
+      "role": "assistant",
+      "content": "As an AI, I don't have personal knowledge or experiences like knowing individuals named \"보리\".  \n\nIt's possible:\n\n* **\"보리\" is a Korean name:** \n\nKorean names can be quite unique, and I might not recognize them unless they are very common.\n* **\"보리\" is someone you know personally:** I don't have access to your personal information or relationships.\n\n\nCould you tell me more about \"보리\"? For example:\n\n* Are they a friend, family member, or celebrity?\n* What context did you hear this name in? \n\n\nKnowing more will help me understand who \"보리\" is and potentially provide you with more useful information."
+    }
+  ]
+}
