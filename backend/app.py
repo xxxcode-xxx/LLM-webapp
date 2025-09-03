@@ -3,6 +3,7 @@ from flask import Flask, request, Response, jsonify
 from flask_cors import CORS
 import ollama
 from dotenv import load_dotenv
+from pydantic import BaseModel
 
 load_dotenv()
 
@@ -27,6 +28,9 @@ def _to_ollama_messages(msgs):
 def health():
     return jsonify(status="ok", model=DEFAULT_MODEL)
 
+@app.get("/")
+def this_call():
+    return jsonify(status="ok", model=DEFAULT_MODEL)
 
 @app.get("/api/models")
 def models():
@@ -60,6 +64,17 @@ def models():
 
     return jsonify(models=names)
 
+class Query(BaseModel):
+    question: str
+
+
+@app.post("/v1/getData")
+async def get_answer(query: Query):
+    if "안녕" in query.question:
+        answer = "안녕하세요 😀"
+    else:
+        answer = f"'{query.question}'에 대한 답변을 준비 중입니다."
+    return {"question": query.question, "answer": answer};
 
 @app.post("/api/chat")
 def chat():
